@@ -80,7 +80,7 @@ export default function ProjectGrid() {
                       src={project.image}
                       alt={project.title}
                       className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
-                      fill unoptimized
+                      fill unoptimized unoptimized
                       sizes="(max-width: 768px) 100vw, 360px"
                      unoptimized/>
                     <div className="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-opacity duration-300" />
@@ -130,7 +130,7 @@ export default function ProjectGrid() {
                     src={project.image}
                     alt={project.title}
                     className="w-full h-full object-cover object-center"
-                    fill unoptimized
+                    fill unoptimized unoptimized
                     sizes="200px"
                    unoptimized/>
                 </div>
@@ -184,6 +184,7 @@ export default function ProjectGrid() {
     </Section>
   );
 }
+
 
 
 

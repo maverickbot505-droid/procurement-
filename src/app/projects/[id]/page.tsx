@@ -21,7 +21,7 @@ function ProjectView({ project }: { project: Project }) {
           src={project.image}
           alt={project.title}
           className="absolute inset-0 w-full h-full object-cover object-center"
-          fill unoptimized
+          fill unoptimized unoptimized
           sizes="(max-width: 768px) 100vw, 1400px"
           priority
          unoptimized/>
@@ -50,7 +50,7 @@ function ProjectView({ project }: { project: Project }) {
                   src={project.image}
                   alt={project.title}
                   className="w-full h-[400px] object-cover object-center"
-                  fill unoptimized
+                  fill unoptimized unoptimized
                   sizes="(max-width: 768px) 100vw, 600px"
                  unoptimized/>
               </div>
@@ -141,6 +141,7 @@ export async function generateMetadata({ params }: { params: { id: string } }) {
     description: project.description,
   };
 }
+
 
 
 

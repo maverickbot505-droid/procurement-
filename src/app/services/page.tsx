@@ -166,7 +166,7 @@ export default function ServicesPage() {
             src="/images/services/hero.svg"
             alt="Industrial procurement and contracting operations"
             className="absolute inset-0 w-full h-full object-cover object-center"
-            fill unoptimized
+            fill unoptimized unoptimized
             sizes="(max-width: 768px) 100vw, 1400px"
             priority
            unoptimized/>
@@ -197,7 +197,7 @@ export default function ServicesPage() {
                       src={service.image}
                       alt={service.title}
                       className="absolute inset-0 w-full h-full object-cover object-center"
-                      fill unoptimized
+                      fill unoptimized unoptimized
                       sizes="(max-width: 768px) 100vw, 600px"
                      unoptimized/>
                     <div className="absolute bottom-6 left-6 right-6">
@@ -282,6 +282,7 @@ export default function ServicesPage() {
     </div>
   );
 }
+
 
 
 

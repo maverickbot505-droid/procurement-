@@ -56,7 +56,7 @@ export default function CompanyIntro() {
                 src="/images/intro/company.svg"
                 alt="Professional team reviewing project plans at a construction site"
                 className="absolute inset-0 w-full h-full object-cover object-center"
-                fill unoptimized
+                fill unoptimized unoptimized
                 sizes="(max-width: 768px) 100vw, 600px"
                unoptimized/>
               <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent" />
@@ -101,6 +101,7 @@ export default function CompanyIntro() {
     </section>
   );
 }
+
 
 
 

@@ -62,7 +62,7 @@ export default function FeaturedProjects() {
                     src={project.image}
                     alt={project.title}
                     className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
-                    fill unoptimized
+                    fill unoptimized unoptimized
                     sizes="(max-width: 768px) 100vw, 360px"
                    unoptimized/>
                   <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-opacity duration-300" />
@@ -97,5 +97,6 @@ export default function FeaturedProjects() {
     </section>
   );
 }
+
 
 

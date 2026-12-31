@@ -16,7 +16,7 @@ export default function Hero() {
           src="/images/hero/hero-main.svg"
           alt="Professional construction and logistics site at dusk"
           className="absolute inset-0 w-full h-full object-cover object-center"
-          fill unoptimized
+          fill unoptimized unoptimized
           sizes="(max-width: 768px) 100vw, 1200px"
           priority
          unoptimized/>
@@ -95,6 +95,7 @@ export default function Hero() {
     </section>
   );
 }
+
 
 
 

@@ -61,7 +61,7 @@ export default function Testimonials() {
                     src={t.image}
                     alt={t.name}
                     className="w-12 h-12 rounded-full object-cover object-center border border-accent/50"
-                    fill unoptimized
+                    fill unoptimized unoptimized
                     sizes="48px"
                    unoptimized/>
                   <div className="absolute -bottom-2 -right-2 w-4 h-4 bg-accent rounded-full border-2 border-white" />
@@ -85,6 +85,7 @@ export default function Testimonials() {
     </section>
   );
 }
+
 
 
 
