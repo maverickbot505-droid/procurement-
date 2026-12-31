@@ -48,9 +48,7 @@ export default function CompanyIntro() {
               src="/images/intro/company.svg"
               alt="Professional team reviewing project plans at a construction site"
               className="absolute inset-0 w-full h-full object-cover object-center"
-              style={{ width: "100%", height: "100%" }}
-              priority
-            />
+              style={{ width: "100%", height: "100%" }}/>
             <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent" />
             <div className="absolute bottom-6 left-6 right-6">
               <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white text-primary text-xs font-bold uppercase tracking-wider backdrop-blur-sm">
@@ -92,3 +90,4 @@ export default function CompanyIntro() {
     </section>
   );
 }
+

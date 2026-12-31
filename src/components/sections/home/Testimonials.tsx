@@ -2,7 +2,6 @@
 
 import * as React from "react";
 import { motion } from "framer-motion";
-import Image from "next/image";
 import { Quote } from "lucide-react";
 import { testimonialsData } from "@/data/stats";
 import { fadeInUp, staggerContainer, staggerItem } from "@/lib/animations";
@@ -57,13 +56,12 @@ export default function Testimonials() {
               </p>
               <div className="flex items-center gap-4">
                 <div className="relative">
-                  <Image
+                  <img
                     src={t.image}
                     alt={t.name}
                     className="w-12 h-12 rounded-full object-cover object-center border border-accent/50"
-                    fill unoptimized unoptimized
-                    sizes="48px"
-                   unoptimized/>
+                    style={{ width: "48px", height: "48px" }}
+                  />
                   <div className="absolute -bottom-2 -right-2 w-4 h-4 bg-accent rounded-full border-2 border-white" />
                 </div>
                 <div>
@@ -85,6 +83,7 @@ export default function Testimonials() {
     </section>
   );
 }
+
 
 
 

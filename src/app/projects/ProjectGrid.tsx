@@ -2,7 +2,6 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import Image from "next/image";
 import Link from "next/link";
 import { Filter, ArrowRight } from "lucide-react";
 import { projectsData, projectCategories } from "@/data/projects";
@@ -55,9 +54,9 @@ export default function ProjectGrid() {
                 }`}
               >
                 {v === "grid" ? (
-                  <svg className="h-4 w-4" fill unoptimized="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" /></svg>
+                  <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" /></svg>
                 ) : (
-                  <svg className="h-4 w-4" fill unoptimized="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" /></svg>
+                  <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" /></svg>
                 )}
               </button>
             ))}
@@ -76,13 +75,12 @@ export default function ProjectGrid() {
               >
                 <Link href={`/projects/${project.id}`}>
                   <div className="relative h-64 overflow-hidden">
-                    <Image
+                    <img
                       src={project.image}
                       alt={project.title}
                       className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
-                      fill unoptimized unoptimized
-                      sizes="(max-width: 768px) 100vw, 360px"
-                     unoptimized/>
+                      style={{ width: "100%", height: "100%" }}
+                    />
                     <div className="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-opacity duration-300" />
                     <div className="absolute top-4 left-4">
                       <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-white text-primary text-xs font-bold uppercase tracking-wider backdrop-blur-sm">
@@ -126,13 +124,12 @@ export default function ProjectGrid() {
                 className="flex flex-col lg:flex-row gap-6 rounded-xl border border-surface bg-white p-6 shadow-sm hover:shadow-md transition-all"
               >
                 <div className="w-full lg:w-48 h-48 rounded-xl overflow-hidden flex-shrink-0">
-                  <Image
+                  <img
                     src={project.image}
                     alt={project.title}
                     className="w-full h-full object-cover object-center"
-                    fill unoptimized unoptimized
-                    sizes="200px"
-                   unoptimized/>
+                    style={{ width: "100%", height: "100%" }}
+                  />
                 </div>
                 <div className="flex-1 flex flex-col justify-between">
                   <div>
@@ -184,7 +181,3 @@ export default function ProjectGrid() {
     </Section>
   );
 }
-
-
-
-
