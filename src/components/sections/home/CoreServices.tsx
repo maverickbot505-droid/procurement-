@@ -57,7 +57,7 @@ export default function CoreServices() {
                   className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                   fill unoptimized
                   sizes="(max-width: 768px) 100vw, 400px"
-                />
+                 unoptimized/>
                 <div className="absolute inset-0 bg-gradient-to-t from-primary/95 via-primary/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 <div className="absolute bottom-0 left-0 right-0 p-6">
                   <div className="flex items-center gap-2 mb-3">
@@ -97,4 +97,5 @@ export default function CoreServices() {
     </section>
   );
 }
+
 

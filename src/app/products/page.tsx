@@ -24,7 +24,7 @@ export default function ProductsPage() {
             fill unoptimized
             sizes="(max-width: 768px) 100vw, 1400px"
             priority
-          />
+           unoptimized/>
           <div className="absolute inset-0 bg-primary/80" />
           <div className="relative z-10 px-6 py-20 text-center">
             <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/10 text-accent text-xs font-bold uppercase tracking-wider">
@@ -47,6 +47,7 @@ export default function ProductsPage() {
     </div>
   );
 }
+
 
 
 

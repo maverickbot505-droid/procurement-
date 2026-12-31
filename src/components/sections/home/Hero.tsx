@@ -19,7 +19,7 @@ export default function Hero() {
           fill unoptimized
           sizes="(max-width: 768px) 100vw, 1200px"
           priority
-        />
+         unoptimized/>
         <div className="absolute inset-0 bg-gradient-to-b from-primary/70 via-primary/40 to-primary/80" />
         <div
           className="absolute inset-0 [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000000_70%,transparent_70%)] opacity-40 pointer-events-none"
@@ -95,6 +95,7 @@ export default function Hero() {
     </section>
   );
 }
+
 
 
 

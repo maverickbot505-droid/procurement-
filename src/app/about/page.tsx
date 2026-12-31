@@ -24,7 +24,7 @@ export default function AboutPage() {
             fill unoptimized
             sizes="(max-width: 768px) 100vw, 1400px"
             priority
-          />
+           unoptimized/>
           <div className="absolute inset-0 bg-primary/80" />
           <div className="relative z-10 px-6 py-20 text-center">
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
@@ -68,7 +68,7 @@ export default function AboutPage() {
                   className="absolute inset-0 w-full h-full object-cover object-center"
                   fill unoptimized
                   sizes="(max-width: 768px) 100vw, 600px"
-                />
+                 unoptimized/>
               </div>
             </div>
           </Section>
@@ -114,5 +114,6 @@ export default function AboutPage() {
     </div>
   );
 }
+
 
 

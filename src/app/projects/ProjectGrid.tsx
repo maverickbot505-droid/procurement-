@@ -82,7 +82,7 @@ export default function ProjectGrid() {
                       className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                       fill unoptimized
                       sizes="(max-width: 768px) 100vw, 360px"
-                    />
+                     unoptimized/>
                     <div className="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-opacity duration-300" />
                     <div className="absolute top-4 left-4">
                       <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-white text-primary text-xs font-bold uppercase tracking-wider backdrop-blur-sm">
@@ -132,7 +132,7 @@ export default function ProjectGrid() {
                     className="w-full h-full object-cover object-center"
                     fill unoptimized
                     sizes="200px"
-                  />
+                   unoptimized/>
                 </div>
                 <div className="flex-1 flex flex-col justify-between">
                   <div>
@@ -184,5 +184,6 @@ export default function ProjectGrid() {
     </Section>
   );
 }
+
 
 

@@ -24,7 +24,7 @@ function ProjectView({ project }: { project: Project }) {
           fill unoptimized
           sizes="(max-width: 768px) 100vw, 1400px"
           priority
-        />
+         unoptimized/>
         <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/40 to-transparent" />
         <div className="absolute bottom-0 left-0 right-0 p-6 lg:p-12">
           <div className="max-w-[1320px] mx-auto">
@@ -52,7 +52,7 @@ function ProjectView({ project }: { project: Project }) {
                   className="w-full h-[400px] object-cover object-center"
                   fill unoptimized
                   sizes="(max-width: 768px) 100vw, 600px"
-                />
+                 unoptimized/>
               </div>
               <div className="flex gap-4">
                 <div className="flex-1 p-4 rounded-xl border border-surface bg-white/50">
@@ -141,5 +141,6 @@ export async function generateMetadata({ params }: { params: { id: string } }) {
     description: project.description,
   };
 }
+
 
 

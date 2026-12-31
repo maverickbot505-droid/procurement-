@@ -63,7 +63,7 @@ export default function Testimonials() {
                     className="w-12 h-12 rounded-full object-cover object-center border border-accent/50"
                     fill unoptimized
                     sizes="48px"
-                  />
+                   unoptimized/>
                   <div className="absolute -bottom-2 -right-2 w-4 h-4 bg-accent rounded-full border-2 border-white" />
                 </div>
                 <div>
@@ -85,5 +85,6 @@ export default function Testimonials() {
     </section>
   );
 }
+
 
 
