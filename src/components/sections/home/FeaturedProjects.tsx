@@ -2,7 +2,6 @@
 
 import * as React from "react";
 import Link from "next/link";
-import Image from "next/image";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { projectsData } from "@/data/projects";
@@ -58,13 +57,13 @@ export default function FeaturedProjects() {
             >
               <Link href={`/projects/${project.id}`}>
                 <div className="relative h-64 overflow-hidden">
-                  <Image
+                  <img
                     src={project.image}
                     alt={project.title}
                     className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
-                    fill unoptimized unoptimized
-                    sizes="(max-width: 768px) 100vw, 360px"
-                   unoptimized/>
+                    style={{ width: "100%", height: "100%" }}
+                    priority
+                  />
                   <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-opacity duration-300" />
                   <div className="absolute top-4 left-4">
                     <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-white text-primary text-xs font-bold uppercase tracking-wider backdrop-blur-sm">
@@ -97,6 +96,3 @@ export default function FeaturedProjects() {
     </section>
   );
 }
-
-
-

@@ -1,7 +1,6 @@
 ﻿"use client";
 
 import * as React from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
@@ -51,13 +50,13 @@ export default function CoreServices() {
               className="group relative"
             >
               <div className="relative h-64 rounded-2xl overflow-hidden border border-surface bg-white shadow-sm transition-all duration-300 group-hover:shadow-xl group-hover:border-primary/30">
-                <Image
+                <img
                   src={service.image}
                   alt={service.title}
                   className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
-                  fill unoptimized unoptimized
-                  sizes="(max-width: 768px) 100vw, 400px"
-                 unoptimized/>
+                  style={{ width: "100%", height: "100%" }}
+                  priority
+                />
                 <div className="absolute inset-0 bg-gradient-to-t from-primary/95 via-primary/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 <div className="absolute bottom-0 left-0 right-0 p-6">
                   <div className="flex items-center gap-2 mb-3">
@@ -97,6 +96,3 @@ export default function CoreServices() {
     </section>
   );
 }
-
-
-

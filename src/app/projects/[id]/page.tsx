@@ -1,11 +1,11 @@
 ﻿import React from "react";
+import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Navbar from "@/components/nav/Navbar";
 import Footer from "@/components/footer/Footer";
 import { Section, Container } from "@/components/ui/section";
-import Image from "next/image";
 import Link from "next/link";
-import { ShieldCheck, Truck, Users, MapPin } from "lucide-react";
+import { ArrowRight, ShieldCheck, Truck, Users, MapPin } from "lucide-react";
 import { projectsData, type Project } from "@/data/projects";
 import { siteConfig } from "@/data/config";
 
@@ -17,14 +17,13 @@ function ProjectView({ project }: { project: Project }) {
   return (
     <>
       <section className="relative h-[60vh] lg:h-[70vh] overflow-hidden">
-        <Image
+        <img
           src={project.image}
           alt={project.title}
           className="absolute inset-0 w-full h-full object-cover object-center"
-          fill unoptimized unoptimized
-          sizes="(max-width: 768px) 100vw, 1400px"
+          style={{ width: "100%", height: "100%" }}
           priority
-         unoptimized/>
+        />
         <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/40 to-transparent" />
         <div className="absolute bottom-0 left-0 right-0 p-6 lg:p-12">
           <div className="max-w-[1320px] mx-auto">
@@ -46,13 +45,12 @@ function ProjectView({ project }: { project: Project }) {
           <div className="grid lg:grid-cols-2 gap-12">
             <div className="space-y-6">
               <div className="rounded-2xl overflow-hidden border border-surface shadow-sm">
-                <Image
+                <img
                   src={project.image}
                   alt={project.title}
                   className="w-full h-[400px] object-cover object-center"
-                  fill unoptimized unoptimized
-                  sizes="(max-width: 768px) 100vw, 600px"
-                 unoptimized/>
+                  style={{ width: "100%", height: "400px" }}
+                />
               </div>
               <div className="flex gap-4">
                 <div className="flex-1 p-4 rounded-xl border border-surface bg-white/50">
@@ -141,7 +139,3 @@ export async function generateMetadata({ params }: { params: { id: string } }) {
     description: project.description,
   };
 }
-
-
-
-

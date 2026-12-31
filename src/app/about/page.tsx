@@ -17,14 +17,13 @@ export default function AboutPage() {
       <Navbar />
       <main className="flex-1">
         <section className="relative min-h-[60vh] flex items-center justify-center overflow-hidden bg-primary">
-          <Image
+          <img
             src="/images/about/hero.svg"
             alt="Corporate office building facade"
             className="absolute inset-0 w-full h-full object-cover object-center"
-            fill unoptimized unoptimized
-            sizes="(max-width: 768px) 100vw, 1400px"
+            style={{ width: "100%", height: "100%" }}
             priority
-           unoptimized/>
+          />
           <div className="absolute inset-0 bg-primary/80" />
           <div className="relative z-10 px-6 py-20 text-center">
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
@@ -62,13 +61,13 @@ export default function AboutPage() {
                 </Link>
               </div>
               <div className="order-1 lg:order-2 relative h-[500px] rounded-2xl overflow-hidden shadow-xl border border-white/60">
-                <Image
+                <img
                   src="/images/about/team.svg"
                   alt="Professional team in discussion"
                   className="absolute inset-0 w-full h-full object-cover object-center"
-                  fill unoptimized unoptimized
-                  sizes="(max-width: 768px) 100vw, 600px"
-                 unoptimized/>
+                  style={{ width: "100%", height: "100%" }}
+                  priority
+                />
               </div>
             </div>
           </Section>
@@ -114,7 +113,3 @@ export default function AboutPage() {
     </div>
   );
 }
-
-
-
-

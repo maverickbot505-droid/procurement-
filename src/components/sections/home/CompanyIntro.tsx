@@ -1,12 +1,10 @@
 ﻿"use client";
 
 import * as React from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { fadeInLeft, fadeInRight, fadeInUp } from "@/lib/animations";
-import { siteConfig } from "@/data/config";
 
 export default function CompanyIntro() {
   return (
@@ -45,27 +43,20 @@ export default function CompanyIntro() {
             </motion.div>
           </div>
 
-          <div className="order-1 lg:order-2 relative">
-            <motion.div
-              variants={fadeInRight}
-              initial="hidden"
-              animate="visible"
-              className="relative h-[500px] w-full rounded-2xl overflow-hidden shadow-2xl border border-white/50"
-            >
-              <Image
-                src="/images/intro/company.svg"
-                alt="Professional team reviewing project plans at a construction site"
-                className="absolute inset-0 w-full h-full object-cover object-center"
-                fill unoptimized unoptimized
-                sizes="(max-width: 768px) 100vw, 600px"
-               unoptimized/>
-              <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent" />
-              <div className="absolute bottom-6 left-6 right-6">
-                <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white text-primary text-xs font-bold uppercase tracking-wider backdrop-blur-sm">
-                  Operational Excellence
-                </span>
-              </div>
-            </motion.div>
+          <div className="order-1 lg:order-2 relative h-[500px] w-full rounded-2xl overflow-hidden shadow-2xl border border-white/50">
+            <img
+              src="/images/intro/company.svg"
+              alt="Professional team reviewing project plans at a construction site"
+              className="absolute inset-0 w-full h-full object-cover object-center"
+              style={{ width: "100%", height: "100%" }}
+              priority
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent" />
+            <div className="absolute bottom-6 left-6 right-6">
+              <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white text-primary text-xs font-bold uppercase tracking-wider backdrop-blur-sm">
+                Operational Excellence
+              </span>
+            </div>
           </div>
         </div>
 
@@ -101,8 +92,3 @@ export default function CompanyIntro() {
     </section>
   );
 }
-
-
-
-
-

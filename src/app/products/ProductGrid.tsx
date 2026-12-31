@@ -2,7 +2,6 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import Image from "next/image";
 import Link from "next/link";
 import { Package, ArrowRight } from "lucide-react";
 import { productsData, productCategories } from "@/data/products";
@@ -53,13 +52,13 @@ export default function ProductGrid() {
               className="group rounded-2xl overflow-hidden border border-surface bg-white shadow-sm hover:shadow-xl transition-all duration-300"
             >
               <div className="relative h-64 overflow-hidden">
-                <Image
+                <img
                   src={product.image}
                   alt={product.name}
                   className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
-                  fill unoptimized unoptimized
-                  sizes="(max-width: 768px) 100vw, 360px"
-                 unoptimized/>
+                  style={{ width: "100%", height: "100%" }}
+                  priority
+                />
                 <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-opacity duration-300" />
                 <div className="absolute top-4 left-4">
                   <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-white text-primary text-xs font-bold uppercase tracking-wider backdrop-blur-sm">
@@ -120,7 +119,3 @@ export default function ProductGrid() {
     </Section>
   );
 }
-
-
-
-

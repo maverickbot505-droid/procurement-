@@ -2,8 +2,6 @@
 import Navbar from "@/components/nav/Navbar";
 import Footer from "@/components/footer/Footer";
 import { Section, Container } from "@/components/ui/section";
-import { motion } from "framer-motion";
-import Image from "next/image";
 import Link from "next/link";
 import { siteConfig } from "@/data/config";
 
@@ -119,14 +117,14 @@ const detailedServices = [
       "Corporate merchandise",
       "Office equipment and supplies",
       "Custom branding",
-      "Bulk order fulfill unoptimizedment",
+      "Bulk order fulfillment",
       "Nationwide distribution",
     ],
     benefits: [
       "Branded solutions",
       "Custom design support",
       "Bulk discounts",
-      "Timely fulfill unoptimizedment",
+      "Timely fulfillment",
     ],
   },
   {
@@ -162,14 +160,13 @@ export default function ServicesPage() {
       <Navbar />
       <main className="flex-1">
         <section className="relative min-h-[55vh] flex items-center justify-center overflow-hidden bg-primary">
-          <Image
+          <img
             src="/images/services/hero.svg"
             alt="Industrial procurement and contracting operations"
             className="absolute inset-0 w-full h-full object-cover object-center"
-            fill unoptimized unoptimized
-            sizes="(max-width: 768px) 100vw, 1400px"
+            style={{ width: "100%", height: "100%" }}
             priority
-           unoptimized/>
+          />
           <div className="absolute inset-0 bg-primary/80" />
           <div className="relative z-10 px-6 py-20 text-center">
             <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/10 text-accent text-xs font-bold uppercase tracking-wider">
@@ -191,15 +188,14 @@ export default function ServicesPage() {
               <section key={service.id} id={service.id} className="mb-24 lg:mb-32">
                 <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
                   <div
-                    className={i % 2 === 0 ? "order-2 lg:order-1" : "order-1 lg:order-2 relative h-[500px] rounded-2xl overflow-hidden shadow-xl border border-white/60"}
+                    className={i % 2 === 0 ? "order-2 lg:order-1 relative h-[500px]" : "order-1 lg:order-2 relative h-[500px]"}
                   >
-                    <Image
+                    <img
                       src={service.image}
                       alt={service.title}
                       className="absolute inset-0 w-full h-full object-cover object-center"
-                      fill unoptimized unoptimized
-                      sizes="(max-width: 768px) 100vw, 600px"
-                     unoptimized/>
+                      style={{ width: "100%", height: "100%" }}
+                    />
                     <div className="absolute bottom-6 left-6 right-6">
                       <span className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-white text-primary text-xs font-bold uppercase tracking-wider backdrop-blur-sm shadow-sm">
                         Available Nationwide
@@ -282,8 +278,3 @@ export default function ServicesPage() {
     </div>
   );
 }
-
-
-
-
-
