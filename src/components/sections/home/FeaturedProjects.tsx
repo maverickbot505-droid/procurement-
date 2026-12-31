@@ -60,7 +60,7 @@ export default function FeaturedProjects() {
                   <img
                     src={project.image}
                     alt={project.title}
-                    className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"/>
+                    className="absolute inset-0 w-full h-full  group-hover:scale-105 transition-transform duration-500" style={{ display: "block" }}/>
                   <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-opacity duration-300" />
                   <div className="absolute top-4 left-4">
                     <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-white text-primary text-xs font-bold uppercase tracking-wider backdrop-blur-sm">
@@ -93,5 +93,6 @@ export default function FeaturedProjects() {
     </section>
   );
 }
+
 
 

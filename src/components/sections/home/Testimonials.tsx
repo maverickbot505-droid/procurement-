@@ -59,8 +59,7 @@ export default function Testimonials() {
                   <img
                     src={t.image}
                     alt={t.name}
-                    className="w-12 h-12 rounded-full object-cover object-center border border-accent/50"
-                    style={{ width: "48px", height: "48px" }}
+                    className="w-12 h-12 rounded-full  border border-accent/50" style={{ display: "block", width: "48px", height: "48px" }}
                   />
                   <div className="absolute -bottom-2 -right-2 w-4 h-4 bg-accent rounded-full border-2 border-white" />
                 </div>
@@ -83,6 +82,8 @@ export default function Testimonials() {
     </section>
   );
 }
+
+
 
 
 

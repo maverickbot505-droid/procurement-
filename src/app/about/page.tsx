@@ -20,7 +20,7 @@ export default function AboutPage() {
           <img
             src="/images/about/hero.svg" width="1600" height="600"
             alt="Corporate office building facade"
-            className="absolute inset-0 w-full h-full object-cover object-center"/>
+            className="absolute inset-0 w-full h-full " style={{ display: "block" }}/>
           <div className="absolute inset-0 bg-primary/80" />
           <div className="relative z-10 px-6 py-20 text-center">
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
@@ -61,7 +61,7 @@ export default function AboutPage() {
                 <img
                   src="/images/about/team.svg" width="800" height="600"
                   alt="Professional team in discussion"
-                  className="absolute inset-0 w-full h-full object-cover object-center"/>
+                  className="absolute inset-0 w-full h-full " style={{ display: "block" }}/>
               </div>
             </div>
           </Section>
@@ -107,6 +107,9 @@ export default function AboutPage() {
     </div>
   );
 }
+
+
+
 
 
 

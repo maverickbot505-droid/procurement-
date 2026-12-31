@@ -20,7 +20,7 @@ function ProjectView({ project }: { project: Project }) {
         <img
           src={project.image}
           alt={project.title}
-          className="absolute inset-0 w-full h-full object-cover object-center"/>
+          className="absolute inset-0 w-full h-full " style={{ display: "block" }}/>
         <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/40 to-transparent" />
         <div className="absolute bottom-0 left-0 right-0 p-6 lg:p-12">
           <div className="max-w-[1320px] mx-auto">
@@ -45,8 +45,7 @@ function ProjectView({ project }: { project: Project }) {
                 <img
                   src={project.image}
                   alt={project.title}
-                  className="w-full h-[400px] object-cover object-center"
-                  style={{ width: "100%", height: "400px" }}
+                  className="w-full h-[400px] " style={{ display: "block", width: "100%", height: "400px" }}
                 />
               </div>
               <div className="flex gap-4">
@@ -136,5 +135,7 @@ export async function generateMetadata({ params }: { params: { id: string } }) {
     description: project.description,
   };
 }
+
+
 
 

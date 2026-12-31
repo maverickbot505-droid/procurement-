@@ -19,7 +19,7 @@ export default function ProjectsPage() {
           <img
             src="/images/projects/hero.svg" width="1600" height="600"
             alt="Completed construction and logistics projects"
-            className="absolute inset-0 w-full h-full object-cover object-center"
+            className="absolute inset-0 w-full h-full " style={{ display: "block" }}
           />
           <div className="absolute inset-0 bg-primary/80" />
           <div className="relative z-10 px-6 py-20 text-center">
@@ -42,5 +42,8 @@ export default function ProjectsPage() {
     </div>
   );
 }
+
+
+
 
 

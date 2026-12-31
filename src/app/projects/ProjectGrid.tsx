@@ -78,7 +78,7 @@ export default function ProjectGrid() {
                     <img
                       src={project.image}
                       alt={project.title}
-                      className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                      className="absolute inset-0 w-full h-full  group-hover:scale-105 transition-transform duration-500" style={{ display: "block" }}
                     />
                     <div className="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-opacity duration-300" />
                     <div className="absolute top-4 left-4">
@@ -126,7 +126,7 @@ export default function ProjectGrid() {
                   <img
                     src={project.image}
                     alt={project.title}
-                    className="w-full h-full object-cover object-center"
+                    className="w-full h-full " style={{ display: "block" }}
                   />
                 </div>
                 <div className="flex-1 flex flex-col justify-between">
@@ -179,4 +179,5 @@ export default function ProjectGrid() {
     </Section>
   );
 }
+
 

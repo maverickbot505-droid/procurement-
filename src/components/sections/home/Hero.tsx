@@ -14,7 +14,7 @@ export default function Hero() {
         <img
           src="/images/hero/hero-main.svg" width="1600" height="900"
           alt="Professional construction and logistics site at dusk"
-          className="absolute inset-0 w-full h-full object-cover object-center"/>
+          className="absolute inset-0 w-full h-full " style={{ display: "block" }}/>
         <div className="absolute inset-0 bg-gradient-to-b from-primary/70 via-primary/40 to-primary/80" />
         <div
           className="absolute inset-0 opacity-40 pointer-events-none"
@@ -93,6 +93,9 @@ export default function Hero() {
     </section>
   );
 }
+
+
+
 
 
 
