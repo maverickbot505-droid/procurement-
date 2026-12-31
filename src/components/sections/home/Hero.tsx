@@ -23,7 +23,7 @@ export default function Hero() {
         <div className="absolute inset-0 bg-gradient-to-b from-primary/70 via-primary/40 to-primary/80" />
         <div
           className="absolute inset-0 [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000000_70%,transparent_70%)] opacity-40 pointer-events-none"
-          style={{ backgroundImage: "url(https://grainy-gradients.vercel.app/noise.svg)" }}
+          style={{ backgroundImage: "url(data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22100%25%22%20height=%22100%25%22%3E%3Cfilter%20id=%22noise%22%3E%3CfeTurbulence%20type=%22fractalNoise%22%20baseFrequency=%220.65%22%20numOctaves=%223%22%20stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect%20width=%22100%25%22%20height=%22100%25%22%20filter=%22url(%23noise)%22%20opacity=%220.4%22/%3E%3C/svg%3E)" }}
         />
       </div>
 
@@ -95,6 +95,7 @@ export default function Hero() {
     </section>
   );
 }
+
 
 
 

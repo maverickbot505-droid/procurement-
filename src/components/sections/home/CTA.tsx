@@ -16,7 +16,7 @@ export default function CTA() {
             className="absolute inset-0 opacity-30 pointer-events-none"
             style={{
               backgroundImage:
-                "url(https://grainy-gradients.vercel.app/noise.svg)",
+                "url(data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22100%25%22%20height=%22100%25%22%3E%3Cfilter%20id=%22noise%22%3E%3CfeTurbulence%20type=%22fractalNoise%22%20baseFrequency=%220.65%22%20numOctaves=%223%22%20stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect%20width=%22100%25%22%20height=%22100%25%22%20filter=%22url(%23noise)%22%20opacity=%220.4%22/%3E%3C/svg%3E)",
             }}
           />
           <div className="absolute top-0 left-0 w-72 h-72 bg-accent/20 rounded-full blur-[100px] -translate-x-1/2 -translate-y-1/3" />
@@ -73,3 +73,4 @@ export default function CTA() {
     </section>
   );
 }
+
