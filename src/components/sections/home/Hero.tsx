@@ -12,10 +12,9 @@ export default function Hero() {
     <section className="relative h-\[90vh\] sm:h-\[100vh\] flex items-center justify-center overflow-hidden bg-primary">
       <div className="absolute inset-0 z-0 h-full">
         <img
-          src="/images/hero/hero-main.svg"
+          src="/images/hero/hero-main.svg" width="1600" height="900"
           alt="Professional construction and logistics site at dusk"
-          className="absolute inset-0 w-full h-full object-cover object-center"
-          style={{ width: "100%", height: "100%" }}/>
+          className="absolute inset-0 w-full h-full object-cover object-center"/>
         <div className="absolute inset-0 bg-gradient-to-b from-primary/70 via-primary/40 to-primary/80" />
         <div
           className="absolute inset-0 opacity-40 pointer-events-none"
@@ -94,5 +93,7 @@ export default function Hero() {
     </section>
   );
 }
+
+
 
 

@@ -45,10 +45,9 @@ export default function CompanyIntro() {
 
           <div className="order-1 lg:order-2 relative h-[500px] w-full rounded-2xl overflow-hidden shadow-2xl border border-white/50">
             <img
-              src="/images/intro/company.svg"
+              src="/images/intro/company.svg" width="800" height="600"
               alt="Professional team reviewing project plans at a construction site"
-              className="absolute inset-0 w-full h-full object-cover object-center"
-              style={{ width: "100%", height: "100%" }}/>
+              className="absolute inset-0 w-full h-full object-cover object-center"/>
             <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent" />
             <div className="absolute bottom-6 left-6 right-6">
               <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white text-primary text-xs font-bold uppercase tracking-wider backdrop-blur-sm">
@@ -90,4 +89,6 @@ export default function CompanyIntro() {
     </section>
   );
 }
+
+
 

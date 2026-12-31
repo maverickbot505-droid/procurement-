@@ -20,8 +20,7 @@ function ProjectView({ project }: { project: Project }) {
         <img
           src={project.image}
           alt={project.title}
-          className="absolute inset-0 w-full h-full object-cover object-center"
-          style={{ width: "100%", height: "100%" }}/>
+          className="absolute inset-0 w-full h-full object-cover object-center"/>
         <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/40 to-transparent" />
         <div className="absolute bottom-0 left-0 right-0 p-6 lg:p-12">
           <div className="max-w-[1320px] mx-auto">
@@ -137,4 +136,5 @@ export async function generateMetadata({ params }: { params: { id: string } }) {
     description: project.description,
   };
 }
+
 
