@@ -21,7 +21,7 @@ export default function AboutPage() {
             src="/images/about/hero.svg"
             alt="Corporate office building facade"
             className="absolute inset-0 w-full h-full object-cover object-center"
-            fill
+            fill unoptimized
             sizes="(max-width: 768px) 100vw, 1400px"
             priority
           />
@@ -66,7 +66,7 @@ export default function AboutPage() {
                   src="/images/about/team.svg"
                   alt="Professional team in discussion"
                   className="absolute inset-0 w-full h-full object-cover object-center"
-                  fill
+                  fill unoptimized
                   sizes="(max-width: 768px) 100vw, 600px"
                 />
               </div>
@@ -114,4 +114,5 @@ export default function AboutPage() {
     </div>
   );
 }
+
 

@@ -21,7 +21,7 @@ export default function ProductsPage() {
             src="/images/products/hero.svg"
             alt="Commercial products and merchandise"
             className="absolute inset-0 w-full h-full object-cover object-center"
-            fill
+            fill unoptimized
             sizes="(max-width: 768px) 100vw, 1400px"
             priority
           />
@@ -47,5 +47,6 @@ export default function ProductsPage() {
     </div>
   );
 }
+
 
 

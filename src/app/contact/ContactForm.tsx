@@ -136,7 +136,7 @@ export default function ContactForm() {
                   className="w-9 h-9 rounded-lg flex items-center justify-center border border-surface hover:border-accent hover:text-accent transition-colors text-neutral-600 text-sm"
                 >
                   <span className="sr-only">{key}</span>
-                  <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
+                  <svg width="16" height="16" fill unoptimized="currentColor" viewBox="0 0 24 24">
                     <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-1 16H6V6h12v13zM8 8H6v6h2V8zm12 6H8v-6h12v6z" />
                   </svg>
                 </a>
@@ -317,9 +317,9 @@ export default function ContactForm() {
                   >
                     {status === "submitting" ? (
                       <span>
-                        <svg className="h-4 w-4 animate-spin" fill="none" viewBox="0 0 24 24">
+                        <svg className="h-4 w-4 animate-spin" fill unoptimized="none" viewBox="0 0 24 24">
                           <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" />
-                          <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" />
+                          <path className="opacity-75" fill unoptimized="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" />
                         </svg>
                         Submitting...
                       </span>
@@ -338,3 +338,4 @@ export default function ContactForm() {
     </Section>
   );
 }
+

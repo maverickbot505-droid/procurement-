@@ -57,7 +57,7 @@ export default function ProductGrid() {
                   src={product.image}
                   alt={product.name}
                   className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
-                  fill
+                  fill unoptimized
                   sizes="(max-width: 768px) 100vw, 360px"
                 />
                 <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-opacity duration-300" />
@@ -120,4 +120,5 @@ export default function ProductGrid() {
     </Section>
   );
 }
+
 

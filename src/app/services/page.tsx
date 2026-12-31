@@ -119,14 +119,14 @@ const detailedServices = [
       "Corporate merchandise",
       "Office equipment and supplies",
       "Custom branding",
-      "Bulk order fulfillment",
+      "Bulk order fulfill unoptimizedment",
       "Nationwide distribution",
     ],
     benefits: [
       "Branded solutions",
       "Custom design support",
       "Bulk discounts",
-      "Timely fulfillment",
+      "Timely fulfill unoptimizedment",
     ],
   },
   {
@@ -166,7 +166,7 @@ export default function ServicesPage() {
             src="/images/services/hero.svg"
             alt="Industrial procurement and contracting operations"
             className="absolute inset-0 w-full h-full object-cover object-center"
-            fill
+            fill unoptimized
             sizes="(max-width: 768px) 100vw, 1400px"
             priority
           />
@@ -197,7 +197,7 @@ export default function ServicesPage() {
                       src={service.image}
                       alt={service.title}
                       className="absolute inset-0 w-full h-full object-cover object-center"
-                      fill
+                      fill unoptimized
                       sizes="(max-width: 768px) 100vw, 600px"
                     />
                     <div className="absolute bottom-6 left-6 right-6">
@@ -282,5 +282,6 @@ export default function ServicesPage() {
     </div>
   );
 }
+
 
 
